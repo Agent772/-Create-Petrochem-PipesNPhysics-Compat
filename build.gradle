@@ -17,6 +17,7 @@ repositories {
     maven { url = "https://maven.ithundxr.dev/snapshots" }  // Registrate
     maven { url = "https://api.modrinth.com/maven" }        // Petrochem, Pipes n' Physics
     maven { url = "https://maven.blamejared.com" }          // JEI
+    maven { url = "https://cursemaven.com" }
 }
 
 base {
@@ -95,8 +96,10 @@ dependencies {
     implementation("com.tterrag.registrate:Registrate:${registrate_version}")
 
     // The two mods this compat bridges
-    compileOnly("maven.modrinth:create-petrochem:${petrochem_version}")
-    localRuntime("maven.modrinth:create-petrochem:${petrochem_version}")
+    // compileOnly("maven.modrinth:create-petrochem:${petrochem_version}")
+    // localRuntime("maven.modrinth:create-petrochem:${petrochem_version}")
+    compileOnly("curse.maven:create-petrochem-1494004:10049350")
+    localRuntime("curse.maven:create-petrochem-1494004:10049350")
     compileOnly("maven.modrinth:create-pipes-n-physics:${pipesnphysics_version}")
     localRuntime("maven.modrinth:create-pipes-n-physics:${pipesnphysics_version}")
 
